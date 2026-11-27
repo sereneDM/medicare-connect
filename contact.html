@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conseils médicaux pratiques et contact MediCare Connect.">
+    <title>Conseils et Contact | MediCare Connect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                MediCare<span>Connect.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="medecins.html">Médecins</a></li>
+                <li><a href="rendez-vous.html">Rendez-vous</a></li>
+                <li><a href="mes-rendez-vous.html">Mes rendez-vous</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <span class="eyebrow">NOUS SOMMES À VOTRE ÉCOUTE</span>
+                <h1>Conseils et contact</h1>
+                <p>
+                    Retrouvez des conseils pratiques et contactez
+                    notre équipe pour toute question.
+                </p>
+            </div>
+        </section>
+
+        <!-- Medical advice -->
+        <section class="advice-section section container">
+
+            <div class="section-heading">
+                <span class="eyebrow">BIEN PRÉPARER SA CONSULTATION</span>
+                <h2>Quelques conseils pratiques</h2>
+                <p>
+                    Préparez votre rendez-vous pour faciliter
+                    les échanges avec votre médecin.
+                </p>
+            </div>
+
+            <div class="advice-grid">
+
+                <article class="advice-card">
+                    <div class="advice-icon">01</div>
+                    <h3>Préparez vos documents</h3>
+                    <p>
+                        Pensez à apporter vos anciens examens,
+                        analyses et documents médicaux pertinents.
+                    </p>
+                </article>
+
+                <article class="advice-card">
+                    <div class="advice-icon">02</div>
+                    <h3>Notez vos questions</h3>
+                    <p>
+                        Préparez une liste de vos questions et
+                        des informations importantes à communiquer.
+                    </p>
+                </article>
+
+                <article class="advice-card">
+                    <div class="advice-icon">03</div>
+                    <h3>Respectez l'horaire</h3>
+                    <p>
+                        Essayez d'arriver quelques minutes avant
+                        l'heure prévue de votre consultation.
+                    </p>
+                </article>
+
+                <article class="advice-card">
+                    <div class="advice-icon">04</div>
+                    <h3>Informez votre médecin</h3>
+                    <p>
+                        Communiquez les informations utiles
+                        concernant vos traitements et allergies.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq-section section">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">FOIRE AUX QUESTIONS</span>
+                    <h2>Vous avez des questions ?</h2>
+                    <p>Voici les réponses aux questions les plus fréquentes.</p>
+                </div>
+
+                <div class="faq-list" id="faqList">
+
+                    <article class="faq-item">
+                        <button class="faq-question" type="button"
+                                aria-expanded="false">
+                            Comment prendre un rendez-vous ?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>
+                                Consultez notre catalogue de médecins,
+                                choisissez un spécialiste et sélectionnez
+                                une date et un créneau disponibles.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-question" type="button"
+                                aria-expanded="false">
+                            Comment consulter mes réservations ?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>
+                                Accédez à la page « Mes rendez-vous »
+                                pour retrouver vos réservations enregistrées
+                                sur votre navigateur.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-question" type="button"
+                                aria-expanded="false">
+                            Puis-je annuler un rendez-vous ?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>
+                                Oui. Vous pouvez annuler un rendez-vous
+                                à venir depuis la page « Mes rendez-vous ».
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-question" type="button"
+                                aria-expanded="false">
+                            Mes informations sont-elles sauvegardées ?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>
+                                Les données de démonstration sont enregistrées
+                                localement dans votre navigateur avec
+                                LocalStorage. Aucun serveur n'est utilisé.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="faq-item">
+                        <button class="faq-question" type="button"
+                                aria-expanded="false">
+                            Les rendez-vous sont-ils réels ?
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer" hidden>
+                            <p>
+                                Non. MediCare Connect est un projet
+                                académique. Les médecins et les créneaux
+                                sont entièrement fictifs.
+                            </p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact form -->
+        <section class="contact-section section container">
+
+            <div class="contact-layout">
+
+                <div class="contact-info">
+                    <span class="eyebrow">CONTACTEZ-NOUS</span>
+                    <h2>Comment pouvons-nous vous aider ?</h2>
+                    <p>
+                        Envoyez-nous votre question ou votre message.
+                        Notre formulaire permet de simuler une demande
+                        de contact.
+                    </p>
+
+                    <div class="contact-detail">
+                        <h3>MediCare Connect</h3>
+                        <p>Plateforme médicale de démonstration</p>
+                    </div>
+
+                    <div class="contact-detail">
+                        <h3>Disponibilité</h3>
+                        <p>Accès à la plateforme : 24h/24</p>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="contactName">Nom complet *</label>
+                            <input
+                                type="text"
+                                id="contactName"
+                                name="name"
+                                placeholder="Votre nom"
+                                required
+                            >
+                            <small class="error-message" id="contactNameError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactEmail">Adresse email *</label>
+                            <input
+                                type="email"
+                                id="contactEmail"
+                                name="email"
+                                placeholder="exemple@email.com"
+                                required
+                            >
+                            <small class="error-message" id="contactEmailError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactSubject">Sujet *</label>
+                            <select id="contactSubject" name="subject" required>
+                                <option value="">Choisissez un sujet</option>
+                                <option value="reservation">Question sur une réservation</option>
+                                <option value="doctor">Question sur un médecin</option>
+                                <option value="technical">Problème technique</option>
+                                <option value="other">Autre demande</option>
+                            </select>
+                            <small class="error-message" id="contactSubjectError"></small>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactMessage">Votre message *</label>
+                            <textarea
+                                id="contactMessage"
+                                name="message"
+                                rows="5"
+                                maxlength="1000"
+                                placeholder="Écrivez votre message..."
+                                required
+                            ></textarea>
+                            <small class="error-message" id="contactMessageError"></small>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Envoyer le message
+                        </button>
+
+                        <div id="contactFeedback" role="status" aria-live="polite"></div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 MediCare Connect. Projet académique — Données fictives.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/contact.js"></script>
+
+</body>
+</html>

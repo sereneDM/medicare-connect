@@ -1,0 +1,317 @@
+
+/* =========================================
+   MEDICARE CONNECT
+   Responsive stylesheet
+========================================= */
+
+
+/* TABLETS — 1024px */
+
+@media (max-width: 1024px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px 0;
+    }
+
+    .nav-links {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        gap: 30px;
+    }
+
+    .specialty-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .doctor-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .advice-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .filter-panel {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .appointment-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .booking-layout {
+        grid-template-columns: 1.3fr 1fr;
+    }
+
+    .contact-layout {
+        gap: 30px;
+    }
+
+}
+
+
+/* MOBILE — 768px */
+
+@media (max-width: 768px) {
+
+    .section {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    /* Navigation */
+
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 0;
+    }
+
+    .logo {
+        font-size: 1.35rem;
+    }
+
+    .nav-links {
+        width: 100%;
+        gap: 10px 18px;
+    }
+
+    .nav-links a {
+        font-size: 0.82rem;
+    }
+
+    /* Hero */
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-image {
+        height: 300px;
+    }
+
+    /* Page banners */
+
+    .page-banner {
+        padding: 55px 15px;
+    }
+
+    /* Grids */
+
+    .specialty-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .doctor-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .advice-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Filters */
+
+    .filter-panel {
+        grid-template-columns: 1fr 1fr;
+        padding: 18px;
+    }
+
+    .search-box {
+        grid-column: 1 / -1;
+    }
+
+    .results-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    /* Booking */
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .booking-summary {
+        position: static;
+    }
+
+    .booking-form-container,
+    .contact-form-container {
+        padding: 25px;
+    }
+
+    /* Appointments */
+
+    .appointment-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .appointment-filters {
+        flex-wrap: wrap;
+        align-items: stretch;
+    }
+
+    .appointment-filters .filter-group {
+        min-width: 200px;
+    }
+
+    .appointment-card {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .appointment-actions {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    /* Contact */
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    /* Statistics */
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE — 480px */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 92%;
+    }
+
+    h1 {
+        font-size: 2.1rem;
+    }
+
+    h2 {
+        font-size: 1.7rem;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+    }
+
+    /* Navigation */
+
+    .nav-links {
+        gap: 8px 12px;
+    }
+
+    .nav-links a {
+        font-size: 0.75rem;
+    }
+
+    /* Grids */
+
+    .specialty-grid,
+    .doctor-grid,
+    .advice-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-image {
+        height: 250px;
+    }
+
+    /* Filters */
+
+    .filter-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .search-box {
+        grid-column: auto;
+    }
+
+    /* Forms */
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .booking-form-container,
+    .contact-form-container {
+        padding: 20px;
+    }
+
+    /* Appointment statistics */
+
+    .appointment-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 17px;
+    }
+
+    .stat-card h3 {
+        font-size: 1.6rem;
+    }
+
+    .appointment-filters {
+        flex-direction: column;
+    }
+
+    .appointment-filters .filter-group {
+        width: 100%;
+    }
+
+    /* FAQ */
+
+    .faq-question {
+        padding: 18px;
+        font-size: 0.88rem;
+    }
+
+    .faq-answer {
+        padding: 0 18px 18px;
+    }
+
+    /* Buttons */
+
+    .doctor-actions {
+        flex-direction: column;
+    }
+
+    .doctor-actions .btn {
+        width: 100%;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}

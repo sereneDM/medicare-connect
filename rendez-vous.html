@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Réservez votre consultation médicale avec MediCare Connect.">
+    <title>Prendre rendez-vous | MediCare Connect</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+            <a href="index.html" class="logo">
+                MediCare<span>Connect.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="medecins.html">Médecins</a></li>
+                <li><a href="rendez-vous.html" class="active">Rendez-vous</a></li>
+                <li><a href="mes-rendez-vous.html">Mes rendez-vous</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="page-banner">
+            <div class="container">
+                <span class="eyebrow">RÉSERVATION EN LIGNE</span>
+                <h1>Prenez votre rendez-vous</h1>
+                <p>
+                    Choisissez votre médecin et trouvez un créneau
+                    adapté à votre emploi du temps.
+                </p>
+            </div>
+        </section>
+
+        <section class="booking-section section container">
+
+            <div class="booking-layout">
+
+                <!-- Booking form -->
+                <div class="booking-form-container">
+
+                    <div class="section-heading">
+                        <h2>Informations de réservation</h2>
+                        <p>Complétez les informations ci-dessous.</p>
+                    </div>
+
+                    <form id="appointmentForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="doctorSelect">Choisir un médecin *</label>
+                            <select id="doctorSelect" name="doctor" required>
+                                <option value="">Sélectionnez un médecin</option>
+                            </select>
+                            <small class="error-message" id="doctorError"></small>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="appointmentDate">Date *</label>
+                                <input
+                                    type="date"
+                                    id="appointmentDate"
+                                    name="date"
+                                    required
+                                >
+                                <small class="error-message" id="dateError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="appointmentTime">Créneau horaire *</label>
+                                <select id="appointmentTime" name="time" required disabled>
+                                    <option value="">Choisissez une date d'abord</option>
+                                </select>
+                                <small class="error-message" id="timeError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="lastName">Nom *</label>
+                                <input
+                                    type="text"
+                                    id="lastName"
+                                    name="lastName"
+                                    placeholder="Votre nom"
+                                    required
+                                >
+                                <small class="error-message" id="lastNameError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="firstName">Prénom *</label>
+                                <input
+                                    type="text"
+                                    id="firstName"
+                                    name="firstName"
+                                    placeholder="Votre prénom"
+                                    required
+                                >
+                                <small class="error-message" id="firstNameError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Adresse email *</label>
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="exemple@email.com"
+                                    required
+                                >
+                                <small class="error-message" id="emailError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone">Téléphone *</label>
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    placeholder="Ex : 20 123 456"
+                                    required
+                                >
+                                <small class="error-message" id="phoneError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="reason">Motif de consultation</label>
+                            <textarea
+                                id="reason"
+                                name="reason"
+                                rows="4"
+                                maxlength="300"
+                                placeholder="Décrivez brièvement le motif de votre consultation..."
+                            ></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Continuer vers le récapitulatif
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- Booking summary -->
+                <aside class="booking-summary">
+
+                    <div class="summary-card">
+                        <h3>Récapitulatif</h3>
+
+                        <p class="summary-intro">
+                            Vérifiez les informations de votre réservation.
+                        </p>
+
+                        <div id="bookingSummary">
+                            <p class="summary-placeholder">
+                                Les informations de votre rendez-vous
+                                apparaîtront ici.
+                            </p>
+                        </div>
+
+                        <div id="bookingConfirmation" hidden>
+                            <!-- Confirmation generated by JavaScript -->
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 MediCare Connect. Projet académique — Données fictives.</p>
+        </div>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/rendez-vous.js"></script>
+
+</body>
+</html>
